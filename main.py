@@ -14,6 +14,7 @@ ENTRY = (
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 200 and ENTRY.strip(), "entry must fit the gate"
     out_dir = "/output" if os.path.isdir("/output") else "."
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
